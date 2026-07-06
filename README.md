@@ -1,85 +1,135 @@
 # 📧 AI Email Sender
 
-Send professional emails instantly using AI 🚀
+Generate and send professional emails instantly with AI. 🚀
 
-This app uses AI to generate and send well-structured emails for various purposes like job applications, referrals, leave requests, and more.
-
----
-
-## ✨ Features
-
-* 🤖 AI-generated professional emails
-* 📩 Send emails directly from your Gmail
-* 🔐 Secure (uses App Password, not your real password)
-* 🎯 Supports multiple use cases:
-
-  * Job application
-  * Referral request
-  * Leave request
-  * General professional emails
+AI Email Sender helps you create polished, professional emails for job applications, referrals, leave requests, business communication, and more. The application uses Google Gemini AI to generate email content and securely sends emails through your Gmail account using an App Password.
 
 ---
 
-## 🛠️ Tech Stack
+# ✨ Features
+
+* 🤖 AI-powered professional email generation
+* 📩 Send emails directly from your Gmail account
+* 🔒 Secure authentication using Gmail App Password
+* ✍️ Generate emails for multiple purposes:
+
+  * Job Applications
+  * Referral Requests
+  * Leave Applications
+  * Business & Professional Communication
+* ⚡ Simple and user-friendly Streamlit interface
+
+---
+
+# 🛠️ Tech Stack
 
 * Python
 * Streamlit
 * Agno Agent
 * Google Gemini API
+* SMTP (Gmail)
 
 ---
 
-## 🚀 How to Run Locally
+# 🚀 Getting Started
 
-1. Clone the repo:
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
+## 1. Clone the Repository
 
-2. Install dependencies:
-   pip install -r requirements.txt
+```bash
+git clone https://github.com/ankitkr756208-hash/AI_EMAIL_SENDER.git
+cd AI_EMAIL_SENDER
+```
 
-3. Create `.env` file:
-   GOOGLE_API_KEY=your_api_key_here
-   SENDER_EMAIL=[your_email@gmail.com](mailto:your_email@gmail.com)
-   SENDER_PASSKEY=your_app_password
+## 2. Install Dependencies
 
-4. Run the app:
-   streamlit run app.py
+```bash
+pip install -r requirements.txt
+```
 
----
+## 3. Create a `.env` File
 
-## 🔐 How Email Works
+Create a `.env` file in the project root and add:
 
-* Enter your Gmail address
-* Enter Gmail App Password (not your real password)
+```env
+GOOGLE_API_KEY=your_google_gemini_api_key
+SENDER_EMAIL=your_email@gmail.com
+SENDER_PASSKEY=your_gmail_app_password
+```
 
-👉 Emails will be sent from your own email securely.
+## 4. Run the Application
 
----
-
-## ⚠️ Important Note
-
-* Do NOT use your real Gmail password
-* Always use a Gmail App Password
-* `.env` file is excluded for security
+```bash
+streamlit run app.py
+```
 
 ---
 
-## 🚀 Future Improvements
+# 🔐 Secure Email Sending
 
-* Email preview before sending
-* Templates (job, leave, referral)
-* Resume attachment support
-* Email history
+For security reasons, this project **does not use your Gmail password**.
 
----
+Instead, it uses a **Gmail App Password**.
 
-## 👨‍💻 Author
-
-Alok Kumar
+**Never share your App Password or API Key.**
 
 ---
 
-## ⭐ If you like this project
+# 📌 Use Cases
 
-Give it a star ⭐ on GitHub!
+* Job Application Emails
+* Referral Requests
+* Leave Applications
+* Internship Requests
+* Professional Follow-up Emails
+* Business Communication
+
+---
+
+# 📂 Project Structure
+
+```text
+AI_EMAIL_SENDER/
+│── app.py
+│── requirements.txt
+│── .env
+│── README.md
+└── assets/
+```
+
+---
+
+# 🚀 Future Improvements
+
+* 📄 Email preview before sending
+* 📎 Resume and document attachment support
+* 📝 Multiple email templates
+* 📚 Email history
+* 🌍 Multi-language support
+* 🎨 Rich text editor
+* 📧 Scheduled email sending
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch
+3. Commit your changes
+4. Push the branch
+5. Open a Pull Request
+
+---
+
+# 👨‍💻 Author
+
+**Ankit Kumar**
+
+* GitHub: https://github.com/ankitkr756208-hash
+
+---
+
+# ⭐ Support
+
+If you found this project useful, please consider giving it a **⭐ Star** on GitHub. It helps support the project and motivates future improvements.
